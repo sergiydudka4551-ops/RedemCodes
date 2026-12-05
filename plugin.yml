@@ -1,0 +1,24 @@
+name: RedeemCodes
+version: 1.0.0
+main: me.server.redeemcodes.RedeemCodes
+api-version: '1.21'
+authors: [YourServer]
+description: Система промокодів для Minecraft сервера
+
+commands:
+  redeem:
+    description: Активувати промокод
+    usage: /redeem <код>
+    aliases: [code, promo, промокод]
+  redeemadmin:
+    description: Адмін управління кодами
+    usage: /redeemadmin <create|delete|list|info|toggle|reset|generate|reload>
+    aliases: [ra, rcadmin]
+
+permissions:
+  redeemcodes.use:
+    description: Використовувати /redeem
+    default: true
+  redeemcodes.admin:
+    description: Адмін команди
+    default: op
